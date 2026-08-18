@@ -1,6 +1,6 @@
 Framework: **`MSTest.Sdk`** on .NET's newer **`Microsoft.Testing.Platform`** (MTP) runner — already pinned in `global.json` from the original SDK research, not a new choice. MTP is a genuinely different CLI surface from the older VSTest-based `dotnet test` (its own `--help` says so directly) — coverage and TRX reporting are both built into the runner itself, confirmed against a real scratch project rather than assumed.
 
-**Testing is no longer a separate end-of-migration phase.** `tests/eShop.ServiceDefaults.UnitTests` (26 passing tests) was added and grown *before* the source migration resumed past `IntegrationEventLogEF`. Going forward, every project gets its own test project in the same unit of work as its source files — `src/Shared/` included, despite not being a `.csproj` project itself.
+**Testing is no longer a separate end-of-migration phase.** `tests/eShop.ServiceDefaults.UnitTests` — the first real test project, and now the first to reach **full coverage: all 7 source files, 33 passing tests** — was added and grown *before* the source migration resumed past `IntegrationEventLogEF`. Going forward, every project gets its own test project in the same unit of work as its source files — `src/Shared/` included, despite not being a `.csproj` project itself.
 
 Two patterns worth knowing:
 
