@@ -19,9 +19,10 @@ This wiki is a set of short pointers, not a duplicate of the real documentation 
 - [EventBusRabbitMQ](./⭐-EventBusRabbitMQ) — done: two real bugs found and fixed, split into a Decorator chain
 - [eShop.ServiceDefaults](./⭐-eShop.ServiceDefaults) — done: all 7 source files reviewed, several real fixes (a disabled JWT audience check, a hidden order-dependency, dead code)
 - [IntegrationEventLogEF](./⭐-IntegrationEventLogEF) — done: all 7 source files reviewed, a silent event-type-collision bug found and fixed
-- [Identity.API](./⭐-Identity.API) — in progress: scaffold added, 22 dead leftover files confirmed and excluded from the migration
+- [Identity.API](./⭐-Identity.API) — in progress: `Models`/`Configuration`/`Data` and 5 of 6 Quickstart areas done, converted straight to a JSON API rather than added as Razor first
 
 ## Elsewhere
 
 - [GitHub Project board](https://github.com/users/Terrence721/projects/5)
-- [Portfolio hub](https://terrence721.github.io/) — links to this project's own [case-study page](https://terrence721.github.io/eshop-full/portfolio.html)
+- [Portfolio hub](https://terrence721.github.io/) — this project's card
+- [Case study](https://terrence721.github.io/eshop-full/portfolio.html) — the numbered ledger of real bugs found and fixed, published but not linked from the portfolio hub's card by choice
