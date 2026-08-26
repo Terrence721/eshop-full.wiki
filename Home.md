@@ -2,7 +2,7 @@ An independently modernized build of Microsoft's [dotnet/eShop](https://github.c
 
 This wiki is a set of short pointers, not a duplicate of the real documentation — each page states one thing worth knowing and links to the authoritative source (`todo.md`, `docs/architecturedesign.md`, the commit that did the work) rather than repeating it. For the full picture, start with [`README.md`](https://github.com/Terrence721/eshop-full#readme) and [`todo.md`](https://github.com/Terrence721/eshop-full/blob/main/todo.md) in the main repo.
 
-**Status: early, but moving.** `src/Shared/`, `EventBus`, `EventBusRabbitMQ`, `eShop.ServiceDefaults`, and `IntegrationEventLogEF` are added and reviewed — all four also have complete test coverage now, 83 tests total, see [Testing](./⭐-Testing). `Identity.API` is in progress; the other 15 of 21 planned projects don't exist on disk yet. See [Architecture Overview](./⭐-Architecture-Overview) for the full target shape this repo is being built toward.
+**Status: early, but moving.** `src/Shared/`, `EventBus`, `EventBusRabbitMQ`, `eShop.ServiceDefaults`, `IntegrationEventLogEF`, and `Identity.API` are added and reviewed — all five also have complete test coverage now, 174 tests total, see [Testing](./⭐-Testing). The other 16 of 21 planned projects don't exist on disk yet. See [Architecture Overview](./⭐-Architecture-Overview) for the full target shape this repo is being built toward.
 
 ## Foundation
 
@@ -19,7 +19,7 @@ This wiki is a set of short pointers, not a duplicate of the real documentation 
 - [EventBusRabbitMQ](./⭐-EventBusRabbitMQ) — done: two real bugs found and fixed, split into a Decorator chain
 - [eShop.ServiceDefaults](./⭐-eShop.ServiceDefaults) — done: all 7 source files reviewed, several real fixes (a disabled JWT audience check, a hidden order-dependency, dead code)
 - [IntegrationEventLogEF](./⭐-IntegrationEventLogEF) — done: all 7 source files reviewed, a silent event-type-collision bug found and fixed
-- [Identity.API](./⭐-Identity.API) — in progress: `Models`/`Configuration`/`Data` and 5 of 6 Quickstart areas done, converted straight to a JSON API rather than added as Razor first
+- [Identity.API](./⭐-Identity.API) — done: full source tree (`Models`/`Configuration`/`Data`/`Quickstart`/`Services`/`Program.cs`, 129 files) and `tests/Identity.API.UnitTests` (91 tests) both complete, Quickstart UI converted straight to a JSON API rather than added as Razor first
 
 ## Elsewhere
 
