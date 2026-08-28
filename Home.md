@@ -2,7 +2,7 @@ An independently modernized build of Microsoft's [dotnet/eShop](https://github.c
 
 This wiki is a set of short pointers, not a duplicate of the real documentation — each page states one thing worth knowing and links to the authoritative source (`todo.md`, `docs/architecturedesign.md`, the commit that did the work) rather than repeating it. For the full picture, start with [`README.md`](https://github.com/Terrence721/eshop-full#readme) and [`todo.md`](https://github.com/Terrence721/eshop-full/blob/main/todo.md) in the main repo.
 
-**Status: early, but moving.** `src/Shared/`, `EventBus`, `EventBusRabbitMQ`, `eShop.ServiceDefaults`, `IntegrationEventLogEF`, and `Identity.API` are added and reviewed — all five also have complete test coverage now, 174 tests total, see [Testing](./⭐-Testing). The other 16 of 21 planned projects don't exist on disk yet. See [Architecture Overview](./⭐-Architecture-Overview) for the full target shape this repo is being built toward.
+**Status: early, but moving.** `src/Shared/`, `EventBus`, `EventBusRabbitMQ`, `eShop.ServiceDefaults`, `IntegrationEventLogEF`, and `Identity.API` are added and reviewed — all five also have complete test coverage now, 174 tests total, see [Testing](./⭐-Testing). `Identity.WebApp` (React, replacing Duende's Quickstart Razor UI) has its scaffold added and its `Home` page working against a real dev-proxy to `Identity.API`. The other 15 of 21 planned projects don't exist on disk yet. See [Architecture Overview](./⭐-Architecture-Overview) for the full target shape this repo is being built toward.
 
 ## Foundation
 
