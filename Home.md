@@ -2,7 +2,7 @@ An independently modernized build of Microsoft's [dotnet/eShop](https://github.c
 
 This wiki is a set of short pointers, not a duplicate of the real documentation — each page states one thing worth knowing and links to the authoritative source (`todo.md`, `docs/architecturedesign.md`, the commit that did the work) rather than repeating it. For the full picture, start with [`README.md`](https://github.com/Terrence721/eshop-full#readme) and [`todo.md`](https://github.com/Terrence721/eshop-full/blob/main/todo.md) in the main repo.
 
-**Status: early, but moving.** `src/Shared/`, `EventBus`, `EventBusRabbitMQ`, `eShop.ServiceDefaults`, `IntegrationEventLogEF`, and `Identity.API` are added and reviewed — all five also have complete test coverage now, 174 tests total, see [Testing](./⭐-Testing). `Identity.WebApp` (React, replacing Duende's Quickstart Razor UI) has its scaffold added and its `Home` page working against a real dev-proxy to `Identity.API`. The other 15 of 21 planned projects don't exist on disk yet. See [Architecture Overview](./⭐-Architecture-Overview) for the full target shape this repo is being built toward.
+**Status: early, but moving.** `src/Shared/`, `EventBus`, `EventBusRabbitMQ`, `eShop.ServiceDefaults`, `IntegrationEventLogEF`, and `Identity.API` are added and reviewed — all five also have complete test coverage now, 174 tests total, see [Testing](./⭐-Testing). `Identity.WebApp` (React, replacing Duende's Quickstart Razor UI) has its `Home` area fully done — router wired, its temporary `App.tsx` placeholder retired — against a real dev-proxy to `Identity.API`. Its `Account` area has two real backend bugs found and fixed in `Identity.API` (a missing `ValidationError` field, a dead `ModelState` call that never reached the client), though its frontend pages haven't started yet. The other 15 of 21 planned projects don't exist on disk yet. See [Architecture Overview](./⭐-Architecture-Overview) for the full target shape this repo is being built toward.
 
 ## Foundation
 
@@ -20,9 +20,11 @@ This wiki is a set of short pointers, not a duplicate of the real documentation 
 - [eShop.ServiceDefaults](./⭐-eShop.ServiceDefaults) — done: all 7 source files reviewed, several real fixes (a disabled JWT audience check, a hidden order-dependency, dead code)
 - [IntegrationEventLogEF](./⭐-IntegrationEventLogEF) — done: all 7 source files reviewed, a silent event-type-collision bug found and fixed
 - [Identity.API](./⭐-Identity.API) — done: full source tree (`Models`/`Configuration`/`Data`/`Quickstart`/`Services`/`Program.cs`, 129 files) and `tests/Identity.API.UnitTests` (91 tests) both complete, Quickstart UI converted straight to a JSON API rather than added as Razor first
+- Identity.WebApp — in progress: a pure Yarn/Vite/React workspace (no `.csproj`), replacing Duende's Quickstart Razor UI. `Home` area done; `Account` area has two backend fixes landed in `Identity.API` but no frontend pages yet; `Consent`/`Device`/`Diagnostics`/`Grants` not started
 
 ## Elsewhere
 
 - [GitHub Project board](https://github.com/users/Terrence721/projects/5)
+- [GitHub Milestones](https://github.com/Terrence721/eshop-full/milestones) — Foundation, Domain APIs, Background Workers, Web Frontends, Orchestration & Tests
 - [Portfolio hub](https://terrence721.github.io/) — this project's card
 - [Case study](https://terrence721.github.io/eshop-full/portfolio.html) — the numbered ledger of real bugs found and fixed, published but not linked from the portfolio hub's card by choice
