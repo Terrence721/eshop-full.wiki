@@ -27,3 +27,7 @@ Embedded all 101 catalog pictures and the catalog seed data into `ClientApp/Asse
 ## ClientApp catalog filters (2026-10-24)
 
 Added type/brand filter bars to the Avalonia CatalogView, wired to the existing Select/Apply/Clear logic, with client-side filtering across all 101 products. Verified on desktop, browser, and Android.
+
+## Dead-code cleanup (2026-10-24)
+
+Removed unused `Campaign`/`CampaignItem`/`CampaignRoot`, `PermissionStatus`, `TabParameter`, and `LogoutParameter` (plus `FixCampaignItemPictureUri`) after confirming they had zero runtime references. Full suite stays at 650/650 passing.
