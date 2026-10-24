@@ -23,3 +23,7 @@ Deliberately not bumped: `Asp.Versioning.*` (`10.2.3` / `Microsoft.OpenApi` 3.x)
 ## ClientApp catalog images (2026-10-24)
 
 Embedded all 101 catalog pictures and the catalog seed data into `ClientApp/Assets`, rewrote `CatalogMockService` to surface all 101 products, and added a cached `StringToImageConverter` (avares/HTTP) so the template and detail modal render them on desktop, browser, and Android.
+
+## ClientApp catalog filters (2026-10-24)
+
+Added type/brand filter bars to the Avalonia CatalogView, wired to the existing Select/Apply/Clear logic, with client-side filtering across all 101 products. Verified on desktop, browser, and Android.
