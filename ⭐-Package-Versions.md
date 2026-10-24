@@ -19,3 +19,7 @@ Applied and verified against a full `dotnet build eShop.slnx` (0 errors / 0 warn
 - Frontend: `dotenv` `18.0.7` → `18.0.9`, `vite` `8.3.4` → `8.3.5` (lockfile repaired)
 
 Deliberately not bumped: `Asp.Versioning.*` (`10.2.3` / `Microsoft.OpenApi` 3.x) are not actually resolvable against the ASP.NET 10 stack, so they stay at `10.2.1` / `2.12.2`. No NuGet or npm vulnerabilities were found in the scan.
+
+## ClientApp catalog images (2026-10-24)
+
+Embedded all 101 catalog pictures and the catalog seed data into `ClientApp/Assets`, rewrote `CatalogMockService` to surface all 101 products, and added a cached `StringToImageConverter` (avares/HTTP) so the template and detail modal render them on desktop, browser, and Android.
