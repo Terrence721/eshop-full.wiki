@@ -7,3 +7,15 @@ Every one of ~50 central package pins in `Directory.Packages.props` was checked 
 - **`Microsoft.VisualStudio.Web.CodeGeneration.Design`**: was stuck on a `.NET-8-RC`-era prerelease (`8.0.0-rc.1.23461.3`); a real stable `10.0.2` release exists now.
 
 See [Architecture Overview](./⭐-Architecture-Overview) for which projects these packages actually gate.
+
+## Recent patch upgrades (2026-10-24)
+
+Applied and verified against a full `dotnet build eShop.slnx` (0 errors / 0 warnings) plus the WebApp production build:
+
+- `AspireVersion` `13.6.3` → `13.6.4` (all `Aspire.*` pins)
+- `Confluent.Kafka` `2.15.0` → `2.16.0`
+- `Polly.Core` `8.7.0` → `8.8.0`
+- `Scalar.AspNetCore` `2.17.1` → `2.18.3`
+- Frontend: `dotenv` `18.0.7` → `18.0.9`, `vite` `8.3.4` → `8.3.5` (lockfile repaired)
+
+Deliberately not bumped: `Asp.Versioning.*` (`10.2.3` / `Microsoft.OpenApi` 3.x) are not actually resolvable against the ASP.NET 10 stack, so they stay at `10.2.1` / `2.12.2`. No NuGet or npm vulnerabilities were found in the scan.
